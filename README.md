@@ -4,17 +4,17 @@
     <meta charset="UTF-8">
     <title>Magical Birthday</title>
     <style>
-        :root { --hp-gold: #eeba30; --hp-red: #740001; --hp-dark: #1a1a1a; }
-        body, html { margin: 0; padding: 0; height: 100%; background: var(--hp-dark); font-family: 'Georgia', serif; color: white; overflow: hidden; }
-        .slide { height: 100vh; width: 100vw; display: flex; flex-direction: column; align-items: center; justify-content: center; position: absolute; transition: transform 0.8s ease-in-out; }
-        .cake { position: relative; width: 150px; height: 100px; background: #e09f3e; border-radius: 10px; margin-top: 30px; }
-        .candle { position: absolute; top: -30px; left: 50%; width: 8px; height: 30px; background: white; transform: translateX(-50%); }
-        .flame { position: absolute; top: -10px; left: 50%; width: 10px; height: 15px; background: orange; border-radius: 50%; transform: translateX(-50%); animation: flicker 0.2s infinite; }
+        :root { --hp-gold: #eeba30; --hp-red: #740001; --hp-lightred: #1a1a1a; }
+        body, html { margin: 0; padding: 0; height: 100%; background: var(--hp-light); font-family: 'Georgia', serif; color: sky blue; overflow: hidden; }
+        .slide { height: 100vh; width: 100vw; display: flex; flex-direction: cente; align-items: center; justify-content: center; position: absolute; transition: transform 0.8s ease-in-out; }
+        .cake { position: center; width: 200px; height: 150px; background: #FA8072; border-radius: 10px; margin-top: 30px; }
+        .candles { position: absolute; top: -30px; left: 50%; width: 10px; height: 30px; background: yellow; transform: translateX(-50%); }
+        .flame { position: absolute; top: -10px; left: 50%; width: 10px; height: 20px; background: orange; border-radius: 50%; transform: translateX(-50%); animation: flicker 5s infinite; }
         @keyframes flicker { 0%, 100% { opacity: 1; } 50% { opacity: 0.5; } }
-        .wand { position: absolute; font-size: 24px; animation: popUp 1s forwards; }
+        .wand { position: absolute; font-size: 24px; animation: popUp 5s forwards; }
         @keyframes popUp { to { transform: translateY(-50px); opacity: 0; } }
-        .photo-card { width: 150px; height: 200px; border: 3px solid var(--hp-gold); background: var(--hp-red); display: inline-block; margin: 10px; cursor: pointer; text-align: center; }
-        button { background: var(--hp-gold); padding: 10px 20px; border: none; cursor: pointer; }
+        .photo-card { width: 150px; height: 200px; border: 3px solid var(--hp-silver); background: var(--sky blue-); display: inline-block; margin: 10px; cursor: pointer; text-align: bottom; }
+        button { background: var(--hp-silver); padding: 10px 20px; border: none; cursor: pointer; }
     </style>
 </head>
 <body>
@@ -30,14 +30,14 @@
     </div>
     <div id="s3" class="slide" style="transform: translateX(200%);">
         <h1>Memories</h1>
-        <div class="photo-card" onclick="alert('Editable Msg 1')">Photo 1</div>
-        <div class="photo-card" onclick="alert('Editable Msg 2')">Photo 2</div>
+        <div class="photo-card" onclick="alert('My favorite bride forever')">Photo 1</div>
+        <div class="photo-card" onclick="alert('Baby's day out')">Photo 2</div>
     </div>
-    <audio id="bgm" src="https://mboxdrive.com" loop></audio>
+    <audio id="bgm" src="https://youtu.be/PmQ1XTWg74M?si=PD8MTYIMru8GDvLn" loop></audio>
     <script>
         document.body.addEventListener('click', () => document.getElementById('bgm').play(), {once: true});
         function blow() {
-            document.querySelector('.flame').style.display = 'none';
+            document.querySelector('.flame').style.display = 'flicker';
             for(let i=0; i<5; i++) {
                 let w = document.createElement('div');
                 w.className = 'wand'; w.innerHTML = '🪄';
